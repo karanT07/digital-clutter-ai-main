@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | Digital Clutter AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "outline": "#717786",
+              "on-secondary-fixed": "#111d26",
+              "on-secondary-fixed-variant": "#3d4853",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#eff1f3",
+              "on-primary-fixed": "#001a41",
+              "on-surface-variant": "#414755",
+              "on-background": "#191c1e",
+              "tertiary-fixed-dim": "#ffb595",
+              "surface": "#f7f9fb",
+              "inverse-primary": "#adc6ff",
+              "on-tertiary-fixed": "#351000",
+              "secondary-fixed-dim": "#bcc8d5",
+              "on-primary-fixed-variant": "#004493",
+              "on-error": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "secondary-container": "#d8e4f2",
+              "outline-variant": "#c1c6d7",
+              "primary-container": "#0070eb",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary": "#54606b",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-container": "#5a6671",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e6e8ea",
+              "inverse-surface": "#2d3133",
+              "tertiary-container": "#c64f00",
+              "primary-fixed-dim": "#adc6ff",
+              "surface-dim": "#d8dadc",
+              "secondary-fixed": "#d8e4f2",
+              "on-surface": "#191c1e",
+              "primary": "#0058bc",
+              "on-primary-container": "#fefcff",
+              "surface-bright": "#f7f9fb",
+              "on-secondary": "#ffffff",
+              "surface-container": "#eceef0",
+              "primary-fixed": "#d8e2ff",
+              "tertiary-fixed": "#ffdbcc",
+              "on-tertiary-container": "#fffbff",
+              "surface-tint": "#005bc1",
+              "tertiary": "#9e3d00",
+              "surface-variant": "#e0e3e5"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .bg-mesh {
+        background-color: #f7f9fb;
+        background-image: 
+          radial-gradient(at 0% 0%, rgba(0, 88, 188, 0.05) 0px, transparent 50%),
+          radial-gradient(at 100% 100%, rgba(0, 112, 235, 0.05) 0px, transparent 50%);
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+    </style>
+</head>
+<body class="font-body text-on-surface bg-mesh min-h-screen flex items-center justify-center p-6">
+<main class="w-full max-w-[440px] flex flex-col items-center">
+<!-- Logo Header -->
+<div class="mb-10 text-center">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-primary-container mb-4 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h1 class="font-headline text-3xl font-extrabold tracking-tighter text-on-surface">Digital Clutter AI</h1>
+<p class="text-on-surface-variant font-medium mt-1">Intelligent Surface</p>
+</div>
+<!-- Auth Card -->
+<div class="w-full glass-card border border-white/40 rounded-xl p-8 shadow-[0_20px_40px_rgba(25,28,30,0.06)] relative overflow-hidden">
+<!-- Decorative Gradient Accent -->
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-primary-container to-secondary-fixed"></div>
+<div class="space-y-6">
+<div class="text-center">
+<h2 class="font-headline text-2xl font-bold tracking-tight text-on-surface">Welcome Back</h2>
+<p class="text-on-surface-variant text-sm mt-1">Enter your credentials to access your curator</p>
+</div>
+<!-- Form -->
+<form class="space-y-5">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant ml-1" for="email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant text-[20px]" data-icon="mail">mail</span>
+<input class="w-full pl-11 pr-4 py-3 bg-surface-container-lowest border-0 rounded-sm ring-1 ring-outline-variant/15 focus:ring-2 focus:ring-primary/20 focus:bg-surface-bright transition-all outline-none placeholder:text-outline-variant text-sm" id="email" placeholder="name@company.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-end px-1">
+<label class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant" for="password">Password</label>
+<a class="text-xs font-medium text-primary hover:underline transition-all opacity-80" href="#">Forgot Password</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant text-[20px]" data-icon="lock">lock</span>
+<input class="w-full pl-11 pr-4 py-3 bg-surface-container-lowest border-0 rounded-sm ring-1 ring-outline-variant/15 focus:ring-2 focus:ring-primary/20 focus:bg-surface-bright transition-all outline-none placeholder:text-outline-variant text-sm" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Remember Me -->
+<div class="flex items-center gap-3 px-1">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary/20 bg-surface-container-lowest" id="remember" type="checkbox"/>
+<label class="text-xs text-on-surface-variant font-medium" for="remember">Keep me signed in for 30 days</label>
+</div>
+<!-- Submit -->
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white font-semibold py-3.5 rounded-DEFAULT shadow-md hover:shadow-lg active:scale-[0.98] transition-all flex items-center justify-center gap-2 group" type="submit">
+<span>Login</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Social Divider -->
+<div class="relative py-2">
+<div class="absolute inset-0 flex items-center"><div class="w-full border-t border-outline-variant/20"></div></div>
+<div class="relative flex justify-center text-xs uppercase"><span class="bg-white/50 px-3 text-outline-variant font-medium tracking-widest">Or continue with</span></div>
+</div>
+<!-- Social Action -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 py-2.5 bg-surface-container-low hover:bg-surface-container-high rounded-sm transition-colors text-sm font-medium text-on-surface-variant">
+<img alt="" class="w-4 h-4" data-alt="Google G Logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMzIshgO-5OudGo4fOd6u7E7PHarS90v4j7oeFEEtkuu4qrHf1KJEzCEoehmMfVxX2glGFjKpjO9ZfVjBVHZKA0WZOiVWL0W_tPwbk7alqoId4LYuD0n3AVkYtBAs5sVQ3-QtiEOqdAnOYn9Ln1ULPvY2dxkACP2x82ShNRlN0EA6ZOXpqjHKJppp2X6WawMnd1dNVia1w9T5H5B48PN2lJw4vLz734x7_0SR_qrkJ01_4ALzd0dlKNPEfZLYYGONImM8LoQaSuJQ"/>
+                        Google
+                    </button>
+<button class="flex items-center justify-center gap-2 py-2.5 bg-surface-container-low hover:bg-surface-container-high rounded-sm transition-colors text-sm font-medium text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="apple" data-weight="fill">ios</span>
+                        Apple
+                    </button>
+</div>
+</div>
+</div>
+<!-- Footer Link -->
+<p class="mt-8 text-sm text-on-surface-variant font-medium">
+            Don't have an account? 
+            <a class="text-primary hover:underline underline-offset-4 ml-1" href="#">Create an Account</a>
+</p>
+<!-- Terms Footer -->
+<footer class="mt-16 text-center space-y-4">
+<p class="font-headline text-[10px] uppercase tracking-[0.2em] text-outline-variant font-bold">© 2024 Digital Clutter AI. Editorial Intelligence.</p>
+<div class="flex gap-6 justify-center">
+<a class="text-xs text-outline-variant hover:text-on-surface transition-colors" href="#">Privacy Policy</a>
+<a class="text-xs text-outline-variant hover:text-on-surface transition-colors" href="#">Terms of Service</a>
+<a class="text-xs text-outline-variant hover:text-on-surface transition-colors" href="#">Cookie Policy</a>
+</div>
+</footer>
+</main>
+<!-- Hidden decorative elements for editorial feel -->
+<div class="fixed top-20 -left-20 w-64 h-64 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="fixed bottom-20 -right-20 w-80 h-80 bg-tertiary-fixed/10 rounded-full blur-[120px] pointer-events-none"></div>
+</body></html>

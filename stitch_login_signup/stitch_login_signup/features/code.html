@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Features - Digital Clutter AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#d8e2ff",
+              "primary": "#0058bc",
+              "tertiary-fixed-dim": "#ffb595",
+              "outline": "#717786",
+              "on-primary-fixed": "#001a41",
+              "on-error-container": "#93000a",
+              "surface": "#f7f9fb",
+              "secondary-fixed-dim": "#bcc8d5",
+              "surface-tint": "#005bc1",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#9e3d00",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-container": "#5a6671",
+              "tertiary-fixed": "#ffdbcc",
+              "on-primary-fixed-variant": "#004493",
+              "on-primary": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "on-tertiary-container": "#fffbff",
+              "inverse-surface": "#2d3133",
+              "surface-container": "#eceef0",
+              "secondary": "#54606b",
+              "on-surface-variant": "#414755",
+              "secondary-fixed": "#d8e4f2",
+              "primary-container": "#0070eb",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#adc6ff",
+              "on-primary-container": "#fefcff",
+              "inverse-on-surface": "#eff1f3",
+              "tertiary-container": "#c64f00",
+              "on-error": "#ffffff",
+              "outline-variant": "#c1c6d7",
+              "on-secondary-fixed-variant": "#3d4853",
+              "secondary-container": "#d8e4f2",
+              "on-tertiary-fixed": "#351000",
+              "on-surface": "#191c1e",
+              "on-background": "#191c1e",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-fixed": "#111d26",
+              "inverse-primary": "#adc6ff",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d8dadc",
+              "surface-variant": "#e0e3e5",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #0058bc 0%, #0070eb 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm flex items-center justify-between px-6 py-3 w-full max-w-full">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold tracking-tighter text-slate-900 font-headline">Digital Clutter AI</span>
+<div class="hidden md:flex items-center gap-6 font-headline tracking-tight text-sm font-medium">
+<a class="text-blue-600 font-semibold border-b-2 border-blue-600 px-1 py-1" href="#">Features</a>
+<a class="text-slate-500 hover:text-slate-900 transition-colors px-1 py-1" href="#">Pricing</a>
+<a class="text-slate-500 hover:text-slate-900 transition-colors px-1 py-1" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-surface-container-low rounded-full px-4 py-1.5 gap-2">
+<span class="material-symbols-outlined text-outline text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40" placeholder="Search features..." type="text"/>
+</div>
+<button class="primary-gradient text-on-primary px-6 py-2 rounded-DEFAULT font-headline text-sm font-bold shadow-sm active:scale-95 transition-all">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-24 pb-20 px-6 max-w-7xl mx-auto">
+<!-- Hero Section: Editorial Asymmetry -->
+<section class="mt-12 mb-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 lg:pr-20">
+<div class="inline-flex items-center gap-2 bg-tertiary-fixed text-on-tertiary-fixed px-4 py-1.5 rounded-full mb-8">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-xs font-bold font-headline tracking-wider uppercase">Editorial Intelligence</span>
+</div>
+<h1 class="font-headline text-5xl lg:text-7xl font-extrabold tracking-tighter text-on-surface mb-6 leading-[1.1]">
+                    The Art of <span class="text-primary italic">Digital Zen.</span>
+</h1>
+<p class="font-body text-lg lg:text-xl text-on-surface-variant mb-10 leading-relaxed max-w-xl">
+                    Experience the next evolution of file management. Digital Clutter AI doesn't just store your data—it understands it.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="primary-gradient text-on-primary px-8 py-4 rounded-DEFAULT font-headline font-bold flex items-center gap-2 group">
+                        Explore Features
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="bg-surface-container-high text-on-surface px-8 py-4 rounded-DEFAULT font-headline font-bold">
+                        Watch Demo
+                    </button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square rounded-xl overflow-hidden bg-surface-container-highest shadow-2xl rotate-3 relative z-10">
+<img alt="Abstract digital geometry" class="w-full h-full object-cover opacity-90" data-alt="Abstract blue and white 3D geometric waves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy4egLwsDhsruSH10VrbLzxFiLbnciX0cx5sut4YzczCwncNx1PPPLjP-2QWdw2R8rjjyi-j6uz0DJ8gBtJ0aM2wMQn9lOBrqAAxbawU_bADvJKsNQa2MpxM-h5oafc2KTy4CpaBHJv4fAu2JGe0fHkXE8CiQJqS2QOP7QAtVjr690_49xkhBJ9yK92P4FvjYHitacyj_eyhza2M0RbAEY0w_L6oRx_y5eEJCtuSR89Ntg_u7vrfbFEVDUt30Or_yuyPDSuzSd3Og"/>
+</div>
+<div class="absolute -bottom-8 -left-8 aspect-video w-64 bg-surface-container-lowest p-6 rounded-DEFAULT shadow-xl z-20 hidden md:block">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<p class="text-[10px] text-outline uppercase font-bold tracking-widest">Live Efficiency</p>
+<p class="text-sm font-bold font-headline">94% Organized</p>
+</div>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-3/4"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Main Features -->
+<section class="mb-32">
+<h2 class="font-headline text-3xl font-extrabold tracking-tight mb-12 text-center">Engineered for Clarity</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[280px]">
+<!-- Smart AI Tagging -->
+<div class="md:col-span-8 bg-surface-container-lowest p-10 rounded-xl relative overflow-hidden group">
+<div class="relative z-10 max-w-md">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">label</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Autonomous Tagging</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Our neural engine scans content, metadata, and context to apply hyper-accurate tags automatically. No more manual sorting.
+                        </p>
+</div>
+<div class="absolute right-0 top-0 bottom-0 w-1/3 flex flex-wrap content-center gap-2 p-8 opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="px-3 py-1 bg-primary text-on-primary rounded-full text-xs">#Invoice</span>
+<span class="px-3 py-1 bg-tertiary text-on-tertiary rounded-full text-xs">#Q3-Report</span>
+<span class="px-3 py-1 bg-secondary text-on-secondary rounded-full text-xs">#Design-Assets</span>
+<span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs">#Legal</span>
+</div>
+</div>
+<!-- Semantic Search -->
+<div class="md:col-span-4 bg-primary text-on-primary p-10 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6">psychology</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Semantic Search</h3>
+<p class="text-primary-fixed opacity-90 leading-relaxed">
+                            Search by concept, not just keywords. Find "that blue receipt from last May" instantly.
+                        </p>
+</div>
+<div class="mt-4 bg-white/10 rounded-lg p-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">search</span>
+<span class="text-sm italic">Blue receipt...</span>
+</div>
+</div>
+<!-- Automated Organization -->
+<div class="md:col-span-4 bg-surface-container-high p-10 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6">auto_fix_high</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Auto-Cluster</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Files are automatically grouped into logical projects and clusters based on shared intent.
+                        </p>
+</div>
+</div>
+<!-- Privacy & Security -->
+<div class="md:col-span-8 bg-surface-container-low p-10 rounded-xl flex items-center justify-between group overflow-hidden">
+<div class="max-w-sm">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">shield_lock</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Privacy-First Core</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Military-grade encryption with local processing options. Your data remains yours, always.
+                        </p>
+</div>
+<div class="hidden lg:block">
+<img alt="Security shield digital" class="w-48 h-48 object-cover rounded-lg rotate-6 group-hover:rotate-0 transition-transform" data-alt="Digital circuit pattern representing high security" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEa52nmCK1YRZRmASnU7Xj9tp9E2C2DqytdoLU90U27fuUWNgaKx0E9BlKmtItCN0YeSpLKI_Hau1Km8nWr8MJxd3RfsDgFbWfIz2S3UBys0PR4yiAtPE8S4hygwK2R6--GaBVI1KGLo68defUPc7q5ZRg4F7i2d4mqWFQqtLPvymfVmI_VZaZp44Y9WYNJUdfMNTDWTCaWAqVJ6gq_pnDuJIy6DaVZVw9vlwo1UNHZePbOHjfG0psm06n-5yBtg3FWwYPYL_oQIk"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature List: Editorial Layout -->
+<section class="mb-32">
+<div class="flex flex-col md:flex-row gap-16">
+<div class="md:w-1/3">
+<h2 class="font-headline text-4xl font-extrabold tracking-tighter mb-6 sticky top-24">Every detail, <br/><span class="text-primary">perfected.</span></h2>
+</div>
+<div class="md:w-2/3 space-y-12">
+<!-- Feature Item -->
+<div class="flex gap-8 group">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">sync</span>
+</div>
+<div>
+<h4 class="font-headline text-xl font-bold mb-2">Cross-Cloud Sync</h4>
+<p class="text-on-surface-variant leading-relaxed max-w-lg">
+                                Unified interface for Dropbox, Google Drive, and local storage. Search everything from a single, beautiful dashboard.
+                            </p>
+</div>
+</div>
+<!-- Feature Item -->
+<div class="flex gap-8 group">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">history</span>
+</div>
+<div>
+<h4 class="font-headline text-xl font-bold mb-2">Temporal Versioning</h4>
+<p class="text-on-surface-variant leading-relaxed max-w-lg">
+                                Revisit previous states of your digital workspace with an intuitive timeline interface. Never lose a draft again.
+                            </p>
+</div>
+</div>
+<!-- Feature Item -->
+<div class="flex gap-8 group">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<h4 class="font-headline text-xl font-bold mb-2">Intelligent Sharing</h4>
+<p class="text-on-surface-variant leading-relaxed max-w-lg">
+                                AI suggests the best collaborators for files based on previous project interactions and department hierarchies.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section: Glassmorphism -->
+<section class="relative bg-primary-container rounded-xl p-12 lg:p-24 overflow-hidden text-center text-on-primary-container">
+<div class="absolute inset-0 opacity-10">
+<img alt="Background texture" class="w-full h-full object-cover" data-alt="Abstract vibrant gradient texture in blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsVFSefoYGNIlrnAAY2VFvCULD0xCIsiYyaa94va4bRDWyYFQiTOF8mim-JUwJLlAAkMxCATZQGgkjFuK59ZYeawHHBgg8GIUlGstq2hSNiOmpdttwr88fvb0uYJ3I5Ose7-6csS33InC7LAISZ_YjUNfGkL7tb9_BKN4OJDYt0eHStaIIsuYeJNro3ERt210SHFWIxcgNDBLB-BElqCrkgSSRNAvi_-jfpcmgaF62piskKxj0nfUdZimIhETWGUaOXjhnf32oqbo"/>
+</div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="font-headline text-4xl lg:text-5xl font-extrabold tracking-tight mb-8">Ready to clear the noise?</h2>
+<p class="text-xl opacity-90 mb-12 font-body">Join 50,000+ professionals reclaiming their focus with Digital Clutter AI.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-surface-container-lowest text-primary px-10 py-4 rounded-DEFAULT font-headline font-bold shadow-lg hover:scale-105 transition-transform">
+                        Start Your Free Trial
+                    </button>
+<button class="border-2 border-on-primary-container/30 px-10 py-4 rounded-DEFAULT font-headline font-bold hover:bg-white/10 transition-colors">
+                        Book Enterprise Demo
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 py-12 w-full flex flex-col items-center justify-center gap-4 text-center">
+<div class="flex flex-col items-center gap-2 mb-4">
+<span class="font-bold text-slate-900 font-headline text-xl">Digital Clutter AI</span>
+<p class="font-manrope text-xs text-slate-500 tracking-wider uppercase">Editorial Intelligence.</p>
+</div>
+<div class="flex gap-8 mb-6">
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Privacy Policy</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Terms of Service</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Cookie Policy</a>
+</div>
+<p class="font-manrope text-xs text-slate-500">© 2024 Digital Clutter AI. Editorial Intelligence.</p>
+</footer>
+</body></html>

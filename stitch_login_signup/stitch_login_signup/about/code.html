@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About | Digital Clutter AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#d8e2ff",
+              "primary": "#0058bc",
+              "tertiary-fixed-dim": "#ffb595",
+              "outline": "#717786",
+              "on-primary-fixed": "#001a41",
+              "on-error-container": "#93000a",
+              "surface": "#f7f9fb",
+              "secondary-fixed-dim": "#bcc8d5",
+              "surface-tint": "#005bc1",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#9e3d00",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-container": "#5a6671",
+              "tertiary-fixed": "#ffdbcc",
+              "on-primary-fixed-variant": "#004493",
+              "on-primary": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "on-tertiary-container": "#fffbff",
+              "inverse-surface": "#2d3133",
+              "surface-container": "#eceef0",
+              "secondary": "#54606b",
+              "on-surface-variant": "#414755",
+              "secondary-fixed": "#d8e4f2",
+              "primary-container": "#0070eb",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#adc6ff",
+              "on-primary-container": "#fefcff",
+              "inverse-on-surface": "#eff1f3",
+              "tertiary-container": "#c64f00",
+              "on-error": "#ffffff",
+              "outline-variant": "#c1c6d7",
+              "on-secondary-fixed-variant": "#3d4853",
+              "secondary-container": "#d8e4f2",
+              "on-tertiary-fixed": "#351000",
+              "on-surface": "#191c1e",
+              "on-background": "#191c1e",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-fixed": "#111d26",
+              "inverse-primary": "#adc6ff",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d8dadc",
+              "surface-variant": "#e0e3e5",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm flex items-center justify-between px-6 py-3 w-full max-w-full font-manrope tracking-tight text-sm font-medium">
+<div class="text-xl font-bold tracking-tighter text-slate-900">Digital Clutter AI</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Features</a>
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Pricing</a>
+<a class="text-blue-600 font-semibold border-b-2 border-blue-600 transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-100/50 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-500" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 hover:bg-slate-100/50 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-500" data-icon="settings">settings</span>
+</button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-5 py-2 rounded-DEFAULT font-semibold transition-all active:scale-95">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-24 pb-20">
+<!-- Hero Section: Editorial Intelligence -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-8">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-6 inline-block">OUR MISSION</span>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold tracking-tighter text-on-surface leading-[0.9] mb-8">
+                        Curation as <br/> <span class="text-primary italic">Intelligence.</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-light max-w-2xl leading-relaxed">
+                        We believe that the future of productivity isn't more storage—it's more clarity. Digital Clutter AI is built to transform chaotic data into a serene, curated gallery of information.
+                    </p>
+</div>
+<div class="lg:col-span-4 hidden lg:block">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-high relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Minimalist modern office space with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtfzReKq3i0vt6zeOt8dCaBXg8GVshwTD_MSOou6Ej4STdFibbc9ibz40qEIBiVmtqW55ueC7gwRawbWOVo1MCQ-pc57pzlwddrdbySPDHhawD8re4PYvdIOyhljJozdGwK8ujxMFgf0aXwW-77PEmssXLPrC8Z6RgJ4wZkakBXKHi3hPojqsc9fvWN8PYseP8sDB9JXXKcSfuehL2muxivNztPdio6k8W1TWBnuCDQmdTKH5Qp9AOTCrW8sEEn3DrbfrTNlJawWk"/>
+<div class="absolute bottom-6 left-6 right-6 p-6 bg-white/10 backdrop-blur-md rounded-lg text-white">
+<p class="text-sm font-medium">Headquarters</p>
+<p class="text-xs opacity-70">San Francisco, CA</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Values: Tonal Architecture -->
+<section class="bg-surface-container-low py-32 mb-32">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-start mb-20 gap-8">
+<h2 class="text-4xl font-headline font-bold tracking-tight text-on-surface max-w-md">Driven by Soft Minimalism &amp; Absolute Clarity</h2>
+<p class="text-on-surface-variant max-w-sm">Our core principles guide every pixel we render and every algorithm we deploy.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest p-10 rounded-xl transition-all hover:translate-y-[-4px]">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="text-xl font-headline font-bold mb-4">Intentional Focus</h3>
+<p class="text-on-surface-variant leading-relaxed">We remove the noise so you can focus on what matters. Every tool in our suite is designed to reduce cognitive load.</p>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-xl transition-all hover:translate-y-[-4px]">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="security">security</span>
+<h3 class="text-xl font-headline font-bold mb-4">Privacy by Design</h3>
+<p class="text-on-surface-variant leading-relaxed">Your data is your intelligence. We use local-first processing to ensure your digital life remains entirely yours.</p>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-xl transition-all hover:translate-y-[-4px]">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="brush">brush</span>
+<h3 class="text-xl font-headline font-bold mb-4">Aesthetic Logic</h3>
+<p class="text-on-surface-variant leading-relaxed">Intelligence should be beautiful. We blend editorial design with functional AI to create a high-end user experience.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section: High-End Bento Grid -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<h2 class="text-5xl font-headline font-extrabold tracking-tighter text-on-surface mb-16">The Architects</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- CEO Card -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container rounded-xl overflow-hidden flex flex-col group">
+<div class="h-full relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Professional portrait of CEO standing in modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk3kKPxPCidC4SegWhQTuAvxv5nPLul2A3RHpvbDkrLJejdWp_RQFU6gJaFdvXUUlxMVVl6RHDOm6HCgueODz_193EIyg2mWEybEM7sengrD094q7N4IWTNoPcfqNms4pbH8HnZbfRuxYTpmJKNFKZCazuuo2l2Do39I-0G7dOyHcl9uZVNXIn7Qkw_8AJZj4FokEHKp-6Z_r0AXxJkRBE3xM-7YJ-w4tbTPdt5CkVz3JBKSGS-Z2GhgMPkYVF9jro1ZWH4VkcCf0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<p class="text-3xl font-headline font-bold">Elena Vance</p>
+<p class="text-primary-fixed font-medium">Founder &amp; CEO</p>
+</div>
+</div>
+</div>
+<!-- Team Member 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between aspect-square group">
+<div class="flex justify-between items-start">
+<div class="w-16 h-16 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform" data-alt="Close up portrait of CTO smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi6MiS5Dh0Dn9pC9dVg3mSMSPn9ffzub6V70I821swXtzBn8Rl-aGdAJU1K7I37a1tUcc7ILlXvL7ypUJcSgxMpTepltDH2sDxgC8xaEDIXs0A6UTbS4J-46nu58SSxdkQglfx-f6428SqkJ6OXH-EGfH6SYTCbzAC2ExOjZTb2Jtx1YQXEi2h-tilelPfLlJZwWhw-cGf9z7lQdKTOWNal_1uiYiHOTuOwGVV1XpYEMow21PN3ZoFNJAWeqwDV-4sbu9FRaajI8Y"/>
+</div>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+<div>
+<p class="text-lg font-headline font-bold">Marcus Chen</p>
+<p class="text-sm text-on-surface-variant">Chief Technology Officer</p>
+</div>
+</div>
+<!-- Team Member 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between aspect-square group">
+<div class="flex justify-between items-start">
+<div class="w-16 h-16 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform" data-alt="Close up portrait of Head of Product" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0OP4MsZj0rDn0xRggnMC76Y1r5cuLvbCUwlIJ_GzQeLBmIqYFat_cEOQkiDKnDj5vcceuZjM_oS7Wx-XP3jz1nASdcpdICsEpCx_Z7XWHA94HpmjKOb6TusoSuZ-qhPH-XVpeK05Swo8BrnYPvFbiOukCzwUzPMITaIUjg7-y5_AWFYye46X4W4Jg_sr8MBs471Z0hv-vQxPJzyKtD1d06I_x6wqRzKtBFZucUr3M6rumQVycjk5es9m_YrFz-BEj9yX4qoUOIFc"/>
+</div>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+<div>
+<p class="text-lg font-headline font-bold">Sarah Jenkins</p>
+<p class="text-sm text-on-surface-variant">Head of Design</p>
+</div>
+</div>
+<!-- Stats/Culture Card -->
+<div class="md:col-span-2 bg-primary text-white p-10 rounded-xl flex flex-col justify-center">
+<p class="text-4xl font-headline font-bold mb-2">45+</p>
+<p class="text-primary-fixed text-lg mb-6">Brilliant minds working across 12 countries to redefine digital order.</p>
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-slate-300"></div>
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-slate-400"></div>
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-slate-500"></div>
+<div class="w-10 h-10 rounded-full border-2 border-primary flex items-center justify-center bg-white text-primary text-xs font-bold">+42</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Join Us Section -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<div class="bg-surface-container-highest p-12 md:p-24 rounded-xl text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-fixed/30 rounded-full blur-[100px] -mr-32 -mt-32"></div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="text-4xl md:text-5xl font-headline font-bold tracking-tight text-on-surface mb-6">Build the surface of future intelligence.</h2>
+<p class="text-on-surface-variant text-lg mb-10">We’re looking for curators, engineers, and designers who believe in the power of less.</p>
+<button class="bg-on-surface text-surface px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95">
+                        View Open Roles
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 py-12 w-full flex flex-col items-center justify-center gap-4 text-center">
+<div class="font-bold text-slate-900 tracking-tighter text-xl">Digital Clutter AI</div>
+<div class="flex gap-8 my-4">
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Privacy Policy</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Terms of Service</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Cookie Policy</a>
+</div>
+<p class="font-manrope text-xs text-slate-500 opacity-80">© 2024 Digital Clutter AI. Editorial Intelligence.</p>
+</footer>
+</body></html>

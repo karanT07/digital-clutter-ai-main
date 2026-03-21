@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile - Digital Clutter AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#d8e2ff",
+              "primary": "#0058bc",
+              "tertiary-fixed-dim": "#ffb595",
+              "outline": "#717786",
+              "on-primary-fixed": "#001a41",
+              "on-error-container": "#93000a",
+              "surface": "#f7f9fb",
+              "secondary-fixed-dim": "#bcc8d5",
+              "surface-tint": "#005bc1",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#9e3d00",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-container": "#5a6671",
+              "tertiary-fixed": "#ffdbcc",
+              "on-primary-fixed-variant": "#004493",
+              "on-primary": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "on-tertiary-container": "#fffbff",
+              "inverse-surface": "#2d3133",
+              "surface-container": "#eceef0",
+              "secondary": "#54606b",
+              "on-surface-variant": "#414755",
+              "secondary-fixed": "#d8e4f2",
+              "primary-container": "#0070eb",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#adc6ff",
+              "on-primary-container": "#fefcff",
+              "inverse-on-surface": "#eff1f3",
+              "tertiary-container": "#c64f00",
+              "on-error": "#ffffff",
+              "outline-variant": "#c1c6d7",
+              "on-secondary-fixed-variant": "#3d4853",
+              "secondary-container": "#d8e4f2",
+              "on-tertiary-fixed": "#351000",
+              "on-surface": "#191c1e",
+              "on-background": "#191c1e",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-fixed": "#111d26",
+              "inverse-primary": "#adc6ff",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d8dadc",
+              "surface-variant": "#e0e3e5",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9fb;
+            color: #191c1e;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 20px 40px rgba(25, 28, 30, 0.06);
+        }
+    </style>
+</head>
+<body class="font-body antialiased">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm flex items-center justify-between px-6 py-3 w-full max-w-full">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold tracking-tighter text-slate-900">Digital Clutter AI</span>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-slate-500 hover:text-slate-900 font-manrope tracking-tight text-sm font-medium transition-colors" href="#">Features</a>
+<a class="text-slate-500 hover:text-slate-900 font-manrope tracking-tight text-sm font-medium transition-colors" href="#">Pricing</a>
+<a class="text-slate-500 hover:text-slate-900 font-manrope tracking-tight text-sm font-medium transition-colors" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-100/50 rounded-full transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-100/50 rounded-full transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant/10">
+<img alt="User profile" data-alt="Professional portrait of a young woman smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF1bdNF-W_JjM3DTctfGWbh5cVdMxZWmCDq1esnRjJt6fX1l9_ZBRuMmlw7YevjXjbv7JkKWSHWoTTxmd2ft8sFWPK4O2Jpverg95MFXyvzrbSO2ttCYZQmQ0i4DsuZ5tilc7Bt18hZYlR8sPoDu8x0sQM4yqeyc_yPle0WviVP6E40vwAZ_s74wLi3s6E3lrivp_Ob9IYqA0gAfKAGRl_cYAbzu7FI9wZjNOzmk2KJZXFBM1o5BcO73AGhuGbrhx5-4cgZ9ccQD4"/>
+</div>
+</div>
+</nav>
+<div class="flex pt-16 min-h-screen">
+<!-- Side Navigation Shell -->
+<aside class="hidden md:flex flex-col h-[calc(100vh-64px)] w-64 p-4 gap-2 bg-slate-50 sticky top-16">
+<div class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-all cursor-pointer">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-manrope text-sm font-semibold">Dashboard</span>
+</div>
+<div class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-all cursor-pointer">
+<span class="material-symbols-outlined">folder_open</span>
+<span class="font-manrope text-sm font-semibold">Files</span>
+</div>
+<div class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-all cursor-pointer">
+<span class="material-symbols-outlined">search</span>
+<span class="font-manrope text-sm font-semibold">Search</span>
+</div>
+<div class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-all cursor-pointer">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="font-manrope text-sm font-semibold">Analytics</span>
+</div>
+<!-- Active State for Profile/Settings -->
+<div class="flex items-center gap-3 bg-white text-blue-700 rounded-xl px-4 py-3 shadow-sm transition-transform duration-200 scale-98">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-manrope text-sm font-semibold">Settings</span>
+</div>
+<div class="mt-auto pt-4 border-t border-slate-200/50">
+<div class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-all cursor-pointer">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="font-manrope text-sm font-semibold">Support</span>
+</div>
+<div class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-all cursor-pointer">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-manrope text-sm font-semibold">Sign Out</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 p-8 md:p-12 lg:p-20 bg-surface">
+<!-- Hero Header Section -->
+<header class="mb-12 max-w-4xl">
+<h1 class="text-5xl font-extrabold font-headline tracking-tight text-on-surface mb-4">Account Profile</h1>
+<p class="text-lg text-on-surface-variant font-body leading-relaxed max-w-2xl">
+                    Manage your personal information and preferences. Your data is analyzed by Lumina Intelligence to optimize your digital workspace.
+                </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 max-w-6xl">
+<!-- Profile Picture & Bio (Asymmetric Left) -->
+<section class="lg:col-span-4 space-y-8">
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow text-center">
+<div class="relative inline-block group mb-6">
+<div class="w-32 h-32 rounded-full overflow-hidden border-4 border-surface-container-high mx-auto ring-2 ring-primary/10">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="Close up portrait of smiling professional woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2Dz-euxtjkOF7wdCTWK3Z-vKbx51rLzyNHaNRwaPv4TlZS_w0gNEgrK8YW_vo4UGxu6ggti2WxBZEIM_Dt1tHwVdjysOPTi-SL0Vj1CqrrG2jIE3jsjFle6T7H4uZWeOUfTV11h1godcNk-GOPo8tk3rToFZovhh1ZCLTSvzuhyhh-lajD9vnpt1w-YNYmUCTRkjMH62KW-Jsa9QPSJO4jsmN4Hgy0T_IWMAO5dIgqtVhKKQn-uYTfkrZ9AOQfs_PoKrHhx238Nw"/>
+</div>
+<button class="absolute bottom-0 right-0 bg-primary p-2 rounded-full text-white shadow-lg transition-transform hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</button>
+</div>
+<h2 class="text-xl font-bold font-headline text-on-surface">Elena Rodriguez</h2>
+<p class="text-sm text-on-surface-variant mb-6">Senior Design Architect</p>
+<div class="inline-flex items-center gap-2 bg-tertiary-fixed px-4 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-xs font-bold text-on-tertiary-fixed">Lumina Verified</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl">
+<h3 class="font-headline font-bold text-on-surface mb-4">Profile Insights</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="text-sm text-on-surface-variant">Storage Efficiency</span>
+<span class="text-sm font-bold text-primary">94%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full">
+<div class="bg-primary h-full rounded-full" style="width: 94%;"></div>
+</div>
+<p class="text-xs text-on-surface-variant italic">"Your digital decluttering score is in the top 5% this month."</p>
+</div>
+</div>
+</section>
+<!-- Information Form (Main Content) -->
+<section class="lg:col-span-8 space-y-8">
+<div class="bg-surface-container-lowest p-10 rounded-xl editorial-shadow">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-2xl font-bold font-headline text-on-surface">Personal Information</h3>
+<span class="material-symbols-outlined text-outline-variant">badge</span>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-semibold text-on-surface-variant ml-1">Full Name</label>
+<input class="w-full px-4 py-3 rounded-sm bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-2 focus:ring-primary/20 bg-surface-bright transition-all outline-none font-medium" type="text" value="Elena Rodriguez"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-semibold text-on-surface-variant ml-1">Professional Title</label>
+<input class="w-full px-4 py-3 rounded-sm bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-2 focus:ring-primary/20 bg-surface-bright transition-all outline-none font-medium" type="text" value="Senior Design Architect"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-semibold text-on-surface-variant ml-1">Email Address</label>
+<input class="w-full px-4 py-3 rounded-sm bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-2 focus:ring-primary/20 bg-surface-bright transition-all outline-none font-medium" type="email" value="elena.r@editorial-clutter.ai"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-semibold text-on-surface-variant ml-1">Bio</label>
+<textarea class="w-full px-4 py-3 rounded-sm bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-2 focus:ring-primary/20 bg-surface-bright transition-all outline-none font-medium resize-none" rows="4">Passionate about organizing digital ecosystems and creating minimalist workflows. Currently leading the visual strategy for the Digital Clutter AI interface.</textarea>
+</div>
+<div class="pt-6 flex justify-end gap-4">
+<button class="px-6 py-2.5 text-sm font-semibold text-primary hover:bg-slate-100 rounded transition-colors" type="button">Discard Changes</button>
+<button class="px-8 py-2.5 text-sm font-semibold text-white bg-gradient-to-br from-primary to-primary-container rounded shadow-lg shadow-primary/20 hover:opacity-90 active:scale-95 transition-all" type="submit">Update Profile</button>
+</div>
+</form>
+</div>
+<!-- Bento Account Overview -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-low p-8 rounded-xl flex items-start gap-4">
+<div class="p-3 bg-white rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary">security</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Account Security</h4>
+<p class="text-sm text-on-surface-variant mb-4">Two-factor authentication is active.</p>
+<button class="text-xs font-bold text-primary flex items-center gap-1 hover:underline">
+                                    Manage Security <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl flex items-start gap-4">
+<div class="p-3 bg-white rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary">credit_card</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Subscription</h4>
+<p class="text-sm text-on-surface-variant mb-4">Pro Plan • Renews Oct 12, 2024</p>
+<button class="text-xs font-bold text-primary flex items-center gap-1 hover:underline">
+                                    View Billing <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+<!-- Footer Shell -->
+<footer class="w-full py-12 bg-slate-100 flex flex-col items-center justify-center gap-4 text-center">
+<div class="font-bold text-slate-900 text-lg">Digital Clutter AI</div>
+<div class="font-manrope text-xs text-slate-500">© 2024 Digital Clutter AI. Editorial Intelligence.</div>
+<div class="flex gap-6">
+<a class="text-xs text-slate-500 hover:text-slate-900 underline transition-all opacity-80" href="#">Privacy Policy</a>
+<a class="text-xs text-slate-500 hover:text-slate-900 underline transition-all opacity-80" href="#">Terms of Service</a>
+<a class="text-xs text-slate-500 hover:text-slate-900 underline transition-all opacity-80" href="#">Cookie Policy</a>
+</div>
+</footer>
+</body></html>

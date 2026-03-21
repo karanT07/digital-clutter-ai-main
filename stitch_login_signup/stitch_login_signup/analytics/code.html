@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#d8e2ff",
+              "primary": "#0058bc",
+              "tertiary-fixed-dim": "#ffb595",
+              "outline": "#717786",
+              "on-primary-fixed": "#001a41",
+              "on-error-container": "#93000a",
+              "surface": "#f7f9fb",
+              "secondary-fixed-dim": "#bcc8d5",
+              "surface-tint": "#005bc1",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#9e3d00",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-container": "#5a6671",
+              "tertiary-fixed": "#ffdbcc",
+              "on-primary-fixed-variant": "#004493",
+              "on-primary": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "on-tertiary-container": "#fffbff",
+              "inverse-surface": "#2d3133",
+              "surface-container": "#eceef0",
+              "secondary": "#54606b",
+              "on-surface-variant": "#414755",
+              "secondary-fixed": "#d8e4f2",
+              "primary-container": "#0070eb",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#adc6ff",
+              "on-primary-container": "#fefcff",
+              "inverse-on-surface": "#eff1f3",
+              "tertiary-container": "#c64f00",
+              "on-error": "#ffffff",
+              "outline-variant": "#c1c6d7",
+              "on-secondary-fixed-variant": "#3d4853",
+              "secondary-container": "#d8e4f2",
+              "on-tertiary-fixed": "#351000",
+              "on-surface": "#191c1e",
+              "on-background": "#191c1e",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-fixed": "#111d26",
+              "inverse-primary": "#adc6ff",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d8dadc",
+              "surface-variant": "#e0e3e5",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-screen w-64 bg-slate-50 dark:bg-slate-950 p-4 gap-2 border-r-0 sticky top-0">
+<div class="flex items-center gap-3 px-4 py-6">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-primary-container flex items-center justify-center text-white shadow-lg">
+<span class="material-symbols-outlined" data-icon="blur_on">blur_on</span>
+</div>
+<div>
+<h1 class="text-lg font-black text-slate-900 dark:text-slate-50 tracking-tighter">Digital Clutter AI</h1>
+<p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Intelligent Surface</p>
+</div>
+</div>
+<nav class="flex-1 mt-4 space-y-1">
+<a class="flex items-center gap-3 text-slate-500 dark:text-slate-400 px-4 py-3 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-semibold text-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 dark:text-slate-400 px-4 py-3 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+<span class="font-semibold text-sm">Files</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 dark:text-slate-400 px-4 py-3 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-semibold text-sm">Search</span>
+</a>
+<a class="flex items-center gap-3 bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300 rounded-xl px-4 py-3 shadow-sm active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="bar_chart" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+<span class="font-semibold text-sm">Analytics</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 dark:text-slate-400 px-4 py-3 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-semibold text-sm">Settings</span>
+</a>
+</nav>
+<div class="mt-auto space-y-1">
+<button class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-primary to-primary-container text-white py-3 rounded-xl font-bold text-sm shadow-md hover:opacity-90 active:scale-95 transition-all mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="upload">upload</span>
+                    Upload New File
+                </button>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:underline text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+                    Support
+                </a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:underline text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                    Sign Out
+                </a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 min-w-0 overflow-auto bg-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-0 md:left-64 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl z-50 flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-4">
+<h2 class="font-headline text-xl font-bold tracking-tight text-on-surface">Analytics Overview</h2>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-6 font-manrope text-sm font-medium">
+<a class="text-slate-500 hover:text-slate-900" href="#">Features</a>
+<a class="text-slate-500 hover:text-slate-900" href="#">Pricing</a>
+<a class="text-slate-500 hover:text-slate-900" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer p-2 hover:bg-surface-container-low rounded-full" data-icon="notifications">notifications</span>
+<div class="w-8 h-8 rounded-full bg-primary-container/20 flex items-center justify-center overflow-hidden border border-primary/10">
+<img alt="User profile" data-alt="Minimalist avatar placeholder for user profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5k0WEPzXiukkJty8LKFKWY_yJGGRJlSzD_lWoV0l7KaMAdFMIX-D5_jzur4azt3j5IBPde-Xza_LrUAqQdg9hjnoTBcKGjGlFv1Ixlr6PFh29LHWvrqxYna37APCBAukkpR79krjsn7Jnb2iTxkJV5_fXliCh-YOnyrUhB0bnCj2tBvJD_CoKDtXQmIW7PU-B5DllBuPxc3lmBqGc-0Yg--Sd3HtgV8u_mZQrG_6gkPQCZVTVUZwr1QftHtIQhJtlX6AgITt0XKA"/>
+</div>
+</div>
+</div>
+</header>
+<div class="pt-24 px-8 pb-12 max-w-7xl mx-auto space-y-10">
+<!-- Hero Section: Editorial Intro -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+<div class="lg:col-span-7 space-y-4">
+<h3 class="text-display-lg font-headline font-extrabold text-5xl tracking-tighter text-on-surface">Intelligence at <span class="text-primary italic">Scale.</span></h3>
+<p class="text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+                            Your digital footprint is being curated by AI. We've optimized 1.2GB of redundant data this week alone.
+                        </p>
+</div>
+<div class="lg:col-span-5 flex flex-wrap gap-3 justify-end">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed px-5 py-2.5 rounded-full flex items-center gap-2 font-semibold text-sm shadow-sm">
+<span class="material-symbols-outlined text-lg" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                            AI Optimized: 14% efficiency up
+                        </div>
+</div>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Storage Widget (Large) -->
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-xl shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -mr-20 -mt-20 blur-3xl transition-all group-hover:bg-primary/10"></div>
+<div class="relative z-10 flex flex-col h-full">
+<div class="flex justify-between items-start mb-12">
+<div>
+<h4 class="text-label-sm font-bold uppercase tracking-widest text-slate-400 mb-1">Storage Insight</h4>
+<p class="text-3xl font-headline font-bold text-on-surface">124.5 GB <span class="text-lg font-medium text-slate-400">/ 500 GB</span></p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="cloud_done">cloud_done</span>
+</div>
+</div>
+<!-- Fake Graph Visualization -->
+<div class="flex-1 flex items-end gap-3 h-48 mb-6">
+<div class="w-full bg-primary-fixed/30 rounded-t-lg h-[40%] hover:bg-primary-container transition-colors relative group/bar">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover/bar:opacity-100 transition-opacity whitespace-nowrap">Mon: 42GB</div>
+</div>
+<div class="w-full bg-primary-fixed/30 rounded-t-lg h-[65%] hover:bg-primary-container transition-colors relative group/bar">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover/bar:opacity-100 transition-opacity">Tue: 68GB</div>
+</div>
+<div class="w-full bg-primary-fixed/30 rounded-t-lg h-[50%] hover:bg-primary-container transition-colors relative group/bar"></div>
+<div class="w-full bg-primary-container rounded-t-lg h-[85%] relative group/bar">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] py-1 px-2 rounded opacity-100 transition-opacity">Today: 124GB</div>
+</div>
+<div class="w-full bg-primary-fixed/30 rounded-t-lg h-[60%] hover:bg-primary-container transition-colors relative group/bar"></div>
+<div class="w-full bg-primary-fixed/30 rounded-t-lg h-[75%] hover:bg-primary-container transition-colors relative group/bar"></div>
+<div class="w-full bg-primary-fixed/30 rounded-t-lg h-[45%] hover:bg-primary-container transition-colors relative group/bar"></div>
+</div>
+<div class="flex justify-between text-[11px] font-bold text-slate-400 uppercase tracking-widest">
+<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+</div>
+</div>
+</div>
+<!-- Activity Widget -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between border-0">
+<div>
+<h4 class="text-label-sm font-bold uppercase tracking-widest text-slate-400 mb-6">Activity Peak</h4>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="insert_drive_file">insert_drive_file</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Files Indexed</p>
+<p class="text-xs text-on-surface-variant">2,492 items total</p>
+</div>
+<div class="ml-auto text-primary font-bold">+12%</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-tertiary" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Clutter Removed</p>
+<p class="text-xs text-on-surface-variant">412 duplicate items</p>
+</div>
+<div class="ml-auto text-tertiary font-bold">-4%</div>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                                View Activity Log <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Tag Distribution Widget -->
+<div class="bg-surface-container-high p-8 rounded-xl">
+<h4 class="text-label-sm font-bold uppercase tracking-widest text-slate-400 mb-6">Popular Tags</h4>
+<div class="space-y-5">
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span>#work_projects</span>
+<span>42%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[42%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span>#finance_2024</span>
+<span>28%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[28%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span>#archived_logs</span>
+<span>15%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant w-[15%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span>#uncategorized</span>
+<span>10%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim w-[10%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- System Health Widget -->
+<div class="lg:col-span-2 bg-gradient-to-br from-primary to-primary-container p-8 rounded-xl text-white flex flex-col md:flex-row items-center gap-10">
+<div class="flex-1 space-y-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="memory" style="font-variation-settings: 'FILL' 1;">memory</span>
+<h4 class="text-sm font-bold uppercase tracking-widest opacity-70">AI Engine Status</h4>
+</div>
+<h3 class="text-3xl font-headline font-extrabold leading-tight">Your digital surface is highly efficient.</h3>
+<p class="text-blue-100 text-sm">Our neural classifier has reduced metadata overhead by 1.2 GB this week. No action required.</p>
+<button class="bg-white text-primary px-6 py-2.5 rounded-lg font-bold text-sm shadow-xl active:scale-95 transition-all">
+                                Run Optimization
+                            </button>
+</div>
+<div class="relative w-40 h-40 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-white/20" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-white" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-dasharray="440" stroke-dashoffset="66" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="text-3xl font-black">85%</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Optimized</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Activity List Style Card -->
+<section class="bg-surface-container-lowest rounded-xl p-8 shadow-sm">
+<div class="flex justify-between items-center mb-8">
+<h4 class="text-xl font-headline font-bold text-on-surface">Intelligent File Events</h4>
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+<div class="space-y-0">
+<div class="group flex items-center gap-6 py-5 hover:bg-surface-container-low px-4 -mx-4 rounded-xl transition-all cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined" data-icon="auto_delete">auto_delete</span>
+</div>
+<div class="flex-1">
+<h5 class="font-bold text-sm text-on-surface">Auto-archived: 'Old_Drafts_2021'</h5>
+<p class="text-xs text-on-surface-variant">Moved 142 items to cold storage based on inactivity.</p>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-on-surface">2 hours ago</p>
+<p class="text-[10px] uppercase font-bold text-slate-400">Success</p>
+</div>
+</div>
+<div class="group flex items-center gap-6 py-5 hover:bg-surface-container-low px-4 -mx-4 rounded-xl transition-all cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined" data-icon="label">label</span>
+</div>
+<div class="flex-1">
+<h5 class="font-bold text-sm text-on-surface">Batch Tagging: 'Project Alpha'</h5>
+<p class="text-xs text-on-surface-variant">AI applied context tags to 24 newly uploaded images.</p>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-on-surface">5 hours ago</p>
+<p class="text-[10px] uppercase font-bold text-slate-400">Completed</p>
+</div>
+</div>
+<div class="group flex items-center gap-6 py-5 hover:bg-surface-container-low px-4 -mx-4 rounded-xl transition-all cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined" data-icon="file_copy">file_copy</span>
+</div>
+<div class="flex-1">
+<h5 class="font-bold text-sm text-on-surface">Duplicate Detection</h5>
+<p class="text-xs text-on-surface-variant">Identified 12 identical copies of 'Revenue_Sheet.xlsx'.</p>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-on-surface">Yesterday</p>
+<p class="text-[10px] uppercase font-bold text-tertiary">Action Needed</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-950 w-full py-12 flex flex-col items-center justify-center gap-4 text-center">
+<div class="font-bold text-slate-900 dark:text-slate-50 tracking-tighter">Digital Clutter AI</div>
+<div class="flex gap-8">
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Privacy Policy</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Terms of Service</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Cookie Policy</a>
+</div>
+<p class="font-manrope text-xs text-slate-500">© 2024 Digital Clutter AI. Editorial Intelligence.</p>
+</footer>
+</main>
+</div>
+<!-- Mobile Navigation Bar -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white shadow-2xl z-[100] flex justify-around items-center px-4 py-3 border-t border-slate-100">
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-bold">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+<span class="text-[10px] font-bold">Files</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="bar_chart" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+<span class="text-[10px] font-bold">Analytics</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] font-bold">Settings</span>
+</button>
+</nav>
+</body></html>

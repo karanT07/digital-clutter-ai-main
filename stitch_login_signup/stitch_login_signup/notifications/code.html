@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#d8e2ff",
+              "primary": "#0058bc",
+              "tertiary-fixed-dim": "#ffb595",
+              "outline": "#717786",
+              "on-primary-fixed": "#001a41",
+              "on-error-container": "#93000a",
+              "surface": "#f7f9fb",
+              "secondary-fixed-dim": "#bcc8d5",
+              "surface-tint": "#005bc1",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#9e3d00",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-container": "#5a6671",
+              "tertiary-fixed": "#ffdbcc",
+              "on-primary-fixed-variant": "#004493",
+              "on-primary": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "on-tertiary-container": "#fffbff",
+              "inverse-surface": "#2d3133",
+              "surface-container": "#eceef0",
+              "secondary": "#54606b",
+              "on-surface-variant": "#414755",
+              "secondary-fixed": "#d8e4f2",
+              "primary-container": "#0070eb",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#adc6ff",
+              "on-primary-container": "#fefcff",
+              "inverse-on-surface": "#eff1f3",
+              "tertiary-container": "#c64f00",
+              "on-error": "#ffffff",
+              "outline-variant": "#c1c6d7",
+              "on-secondary-fixed-variant": "#3d4853",
+              "secondary-container": "#d8e4f2",
+              "on-tertiary-fixed": "#351000",
+              "on-surface": "#191c1e",
+              "on-background": "#191c1e",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-fixed": "#111d26",
+              "inverse-primary": "#adc6ff",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d8dadc",
+              "surface-variant": "#e0e3e5",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm flex items-center justify-between px-6 py-3 w-full max-w-full">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold tracking-tighter text-slate-900">Digital Clutter AI</span>
+<div class="hidden md:flex items-center gap-6">
+<a class="font-manrope tracking-tight text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors" href="#">Features</a>
+<a class="font-manrope tracking-tight text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors" href="#">Pricing</a>
+<a class="font-manrope tracking-tight text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<button class="p-2 text-blue-600 font-semibold border-b-2 border-blue-600 transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-slate-900 hover:bg-slate-100/50 rounded-xl transition-all">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-5 py-2 rounded-DEFAULT font-manrope text-sm font-medium shadow-sm active:scale-95 transition-all">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-24 pb-20 px-6 max-w-7xl mx-auto flex flex-col md:flex-row gap-8">
+<!-- Left Column: Insights & Stats (Asymmetric Layout) -->
+<aside class="w-full md:w-1/3 flex flex-col gap-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-0">
+<h2 class="font-headline text-display-sm font-extrabold tracking-tighter mb-4">Intelligence Pulse</h2>
+<p class="text-on-surface-variant body-md mb-6">AI has analyzed 428 new items in the last 24 hours. Your digital surface is becoming clearer.</p>
+<div class="space-y-4">
+<div class="p-4 bg-tertiary-fixed rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<div>
+<p class="text-on-tertiary-fixed font-semibold text-sm">Priority insight</p>
+<p class="text-on-tertiary-fixed-variant text-xs">3 redundant cloud folders found.</p>
+</div>
+</div>
+<div class="p-4 bg-surface-container-high rounded-xl flex items-center justify-between">
+<span class="text-sm font-medium">Clutter Score</span>
+<span class="text-primary font-bold">12% Reduced</span>
+</div>
+</div>
+</div>
+<!-- Asymmetric Visual Element -->
+<div class="relative h-64 bg-primary-container rounded-xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-50 group-hover:scale-105 transition-transform duration-700" data-alt="Abstract fluid blue and purple patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALxtApipreLwXs8Kp7GxVWlAgBiTFpUJaGLMGBpYuuLYnlLdA4Q0-hSccNFVovaSk1rgsU8jB4zRWjf3F6wJRPyBh0XDPYvyXG326FhnrrBk9wSSkT9ANAAPBOZPAVGDGvgTtgTvoWE9jsoUtuPjvh0HwxJbNEuPovLehxmJaNHSEKhDJhaqgMQeuyePCMK7Sm94Mri1OnNBRaWpd1JBFL5kTKGZ2DhBs-4XTqyuiaM1xZeA_G1GsZnF-tZDPi--Qt7VjAUjYCDzI"/>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<h3 class="text-white font-headline text-xl font-bold">Storage Optimization</h3>
+<p class="text-blue-100 text-sm">Learn how Lumina identifies patterns in your file history.</p>
+</div>
+</div>
+</aside>
+<!-- Right Column: Notifications Feed (The Core Content) -->
+<section class="w-full md:w-2/3">
+<div class="flex items-center justify-between mb-8">
+<h1 class="font-headline text-headline-md font-extrabold tracking-tight">Recent Activity</h1>
+<div class="flex gap-2">
+<button class="px-4 py-1.5 bg-surface-container-high rounded-full text-xs font-semibold hover:bg-surface-container-highest transition-colors">All</button>
+<button class="px-4 py-1.5 text-xs font-semibold text-on-surface-variant hover:text-on-surface transition-colors">System</button>
+<button class="px-4 py-1.5 text-xs font-semibold text-on-surface-variant hover:text-on-surface transition-colors">Insights</button>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Notification Item: AI Action -->
+<div class="group relative bg-surface-container-lowest p-6 rounded-xl hover:shadow-md transition-all duration-300 border-0 flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-semibold text-on-surface">Digital De-cluttering Complete</h3>
+<span class="text-xs text-on-surface-variant font-medium">2m ago</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4">Lumina AI successfully archived 124 temporary download files from your "Work" directory. Estimated space saved: 1.2 GB.</p>
+<div class="flex gap-3">
+<button class="text-primary text-xs font-bold hover:underline">View Log</button>
+<button class="text-on-surface-variant text-xs font-bold hover:text-on-surface">Undo Action</button>
+</div>
+</div>
+</div>
+<!-- Notification Item: Alert -->
+<div class="group relative bg-surface-container-low p-6 rounded-xl transition-all duration-300 border-0 flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-error-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-error" data-icon="warning">warning</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-semibold text-on-surface">Storage Capacity Warning</h3>
+<span class="text-xs text-on-surface-variant font-medium">1h ago</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Your main Dropbox integration is at 98% capacity. AI suggests cleaning 'Old Projects' folder to free up 15GB.</p>
+</div>
+</div>
+<!-- Notification Item: System -->
+<div class="group relative bg-surface-container-lowest p-6 rounded-xl hover:shadow-md transition-all duration-300 border-0 flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="sync">sync</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-semibold text-on-surface">Index Updated</h3>
+<span class="text-xs text-on-surface-variant font-medium">3h ago</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">System successfully re-indexed your personal cloud storage. Neural mapping of files is now 100% accurate.</p>
+</div>
+</div>
+<!-- Notification Item: AI Suggestion (Lumina Style) -->
+<div class="group relative bg-tertiary-fixed/30 p-8 rounded-xl border-0 overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary/10 rounded-full -mr-16 -mt-16 blur-3xl"></div>
+<div class="flex gap-6 relative z-10">
+<div class="flex-shrink-0 w-12 h-12 bg-tertiary text-on-tertiary rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined" data-icon="psychology" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline font-bold text-lg text-on-tertiary-fixed mb-2">New Intelligent Workspace Suggestion</h3>
+<p class="text-sm text-on-tertiary-fixed-variant leading-relaxed mb-6">We've noticed you frequently access "Tax Receipts" and "Client Invoices" together. Would you like Lumina to create a 'Financial 2024' Smart Cluster for you?</p>
+<div class="flex gap-4">
+<button class="bg-tertiary text-on-tertiary px-6 py-2 rounded-full text-xs font-bold hover:opacity-90 transition-all">Create Cluster</button>
+<button class="text-on-tertiary-fixed-variant text-xs font-bold hover:underline">Ignore suggestion</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Item: Old Activity (Dimmed) -->
+<div class="group relative bg-surface-container-lowest opacity-60 p-6 rounded-xl border-0 flex gap-6 grayscale">
+<div class="flex-shrink-0 w-12 h-12 bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="check_circle">check_circle</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-semibold text-on-surface">Weekly Summary Ready</h3>
+<span class="text-xs text-on-surface-variant font-medium">Yesterday</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Your digital efficiency report for last week is now available for review.</p>
+</div>
+</div>
+</div>
+<!-- Footer for Content Area -->
+<div class="mt-12 text-center">
+<button class="text-primary font-headline font-bold text-sm tracking-tight flex items-center gap-2 mx-auto hover:opacity-80 transition-opacity">
+                    Load Archive Activity
+                    <span class="material-symbols-outlined text-sm" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full py-12 bg-slate-100 flex flex-col items-center justify-center gap-4 text-center">
+<div class="flex flex-col gap-2">
+<span class="font-bold text-slate-900">Digital Clutter AI</span>
+<p class="font-manrope text-xs text-slate-500">© 2024 Digital Clutter AI. Editorial Intelligence.</p>
+</div>
+<div class="flex gap-6">
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Privacy Policy</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Terms of Service</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Cookie Policy</a>
+</div>
+</footer>
+<!-- Bottom Mobile Nav (Only visible on mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full bg-white/70 backdrop-blur-xl border-t-0 py-3 px-6 flex justify-around items-center z-50">
+<button class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-blue-600">
+<span class="material-symbols-outlined" data-icon="notifications" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="text-[10px] font-bold">Alerts</span>
+</button>
+<div class="w-12 h-12 -mt-10 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-white" data-icon="add">add</span>
+</div>
+<button class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="text-[10px] font-medium">Search</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</nav>
+</body></html>

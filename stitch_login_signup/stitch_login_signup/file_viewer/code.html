@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Clutter AI - File Viewer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "outline": "#717786",
+              "on-secondary-fixed": "#111d26",
+              "on-secondary-fixed-variant": "#3d4853",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#eff1f3",
+              "on-primary-fixed": "#001a41",
+              "on-surface-variant": "#414755",
+              "on-background": "#191c1e",
+              "tertiary-fixed-dim": "#ffb595",
+              "surface": "#f7f9fb",
+              "inverse-primary": "#adc6ff",
+              "on-tertiary-fixed": "#351000",
+              "secondary-fixed-dim": "#bcc8d5",
+              "on-primary-fixed-variant": "#004493",
+              "on-error": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "secondary-container": "#d8e4f2",
+              "outline-variant": "#c1c6d7",
+              "primary-container": "#0070eb",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary": "#54606b",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-container": "#5a6671",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e6e8ea",
+              "inverse-surface": "#2d3133",
+              "tertiary-container": "#c64f00",
+              "primary-fixed-dim": "#adc6ff",
+              "surface-dim": "#d8dadc",
+              "secondary-fixed": "#d8e4f2",
+              "on-surface": "#191c1e",
+              "primary": "#0058bc",
+              "on-primary-container": "#fefcff",
+              "surface-bright": "#f7f9fb",
+              "on-secondary": "#ffffff",
+              "surface-container": "#eceef0",
+              "primary-fixed": "#d8e2ff",
+              "tertiary-fixed": "#ffdbcc",
+              "on-tertiary-container": "#fffbff",
+              "surface-tint": "#005bc1",
+              "tertiary": "#9e3d00",
+              "surface-variant": "#e0e3e5"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen">
+<!-- SideNavBar Component -->
+<aside class="hidden md:flex flex-col h-screen w-64 bg-slate-50 border-r-0 sticky top-0 p-4 gap-2">
+<div class="flex flex-col gap-1 mb-6 px-4">
+<h1 class="text-lg font-black text-slate-900 tracking-tighter">Digital Clutter AI</h1>
+<p class="text-xs font-medium text-slate-500 uppercase tracking-widest">Intelligent Surface</p>
+</div>
+<nav class="flex-1 flex flex-col gap-2">
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-semibold text-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 bg-white text-blue-700 rounded-xl px-4 py-3 shadow-sm border border-slate-200/50" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="font-semibold text-sm">Files</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-semibold text-sm">Search</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="font-semibold text-sm">Analytics</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-semibold text-sm">Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-4 flex flex-col gap-2 border-t border-slate-200/50">
+<button class="mb-4 bg-gradient-to-br from-primary to-primary-container text-white py-3 px-4 rounded-DEFAULT font-bold text-sm shadow-md hover:opacity-90 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">add</span>
+                Upload New File
+            </button>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-2 hover:bg-slate-200/50 rounded-xl transition-colors text-sm" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+                Support
+            </a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-2 hover:bg-slate-200/50 rounded-xl transition-colors text-sm" href="#">
+<span class="material-symbols-outlined">logout</span>
+                Sign Out
+            </a>
+</div>
+</aside>
+<div class="flex-1 flex flex-col min-w-0">
+<!-- TopNavBar Component -->
+<header class="fixed top-0 right-0 left-0 md:left-64 z-50 bg-white/70 backdrop-blur-xl flex items-center justify-between px-6 py-3 shadow-sm">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-slate-900">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-2 text-slate-500">
+<span class="text-xs font-medium uppercase tracking-widest">Files</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-xs font-semibold text-slate-900">Q4_Financial_Report.pdf</span>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden lg:flex items-center gap-6 font-manrope text-sm font-medium tracking-tight">
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Features</a>
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Pricing</a>
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-3 border-l border-slate-200 pl-6">
+<button class="p-2 hover:bg-slate-100/50 rounded-full transition-colors text-slate-600">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 hover:bg-slate-100/50 rounded-full transition-colors text-slate-600">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-slate-200 overflow-hidden ml-2">
+<img alt="User profile" data-alt="Portrait of a smiling professional user" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCszw67O8wOz0MyXrebkWLLkFUcKfqRe0o3yC3dj6iIMPVO0BqBj8JyiEaOAB3Tg1Sokqdx712RHsIWfg2sqxV14zHrGLLz2tOoFdeU6OgeGdQsx7gDyGziQhOnN4aKNHpsMhlWiYzzLGPuWEWZMOkq8NgJmwKjGq4qhu65jGNdZK60nOBnFECRq6CcrnjJ3o81F59RZ2QVsNwX7dD5XkHFTkbU6sBTUec25TFumNfU59GnkMXQYxcrnOgmn9SqtlDoDhb7X8pgSc"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="pt-20 p-6 md:p-8 flex flex-col lg:flex-row gap-8 min-h-screen">
+<!-- Left: Document Preview -->
+<div class="flex-1 flex flex-col gap-6">
+<!-- Toolbar for preview -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-slate-100">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-50 rounded-lg text-slate-600">
+<span class="material-symbols-outlined">zoom_out</span>
+</button>
+<span class="text-sm font-medium text-slate-500">100%</span>
+<button class="p-2 hover:bg-slate-50 rounded-lg text-slate-600">
+<span class="material-symbols-outlined">zoom_in</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 hover:bg-slate-50 rounded-lg text-slate-600">
+<span class="material-symbols-outlined">navigate_before</span>
+</button>
+<span class="text-sm font-medium">Page 1 of 12</span>
+<button class="p-2 hover:bg-slate-50 rounded-lg text-slate-600">
+<span class="material-symbols-outlined">navigate_next</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 hover:bg-slate-50 rounded-lg text-slate-600">
+<span class="material-symbols-outlined">print</span>
+</button>
+<button class="p-2 hover:bg-slate-50 rounded-lg text-slate-600">
+<span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- Preview Canvas -->
+<div class="flex-1 bg-surface-container-low rounded-xl flex items-center justify-center p-8 relative overflow-hidden min-h-[600px] border border-slate-100 shadow-inner">
+<div class="bg-white shadow-2xl w-full max-w-2xl h-full rounded-sm flex flex-col p-12 overflow-y-auto">
+<div class="flex justify-between items-start mb-12">
+<div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">account_balance</span>
+</div>
+<div class="text-right">
+<h3 class="text-2xl font-black tracking-tighter text-slate-900">ANNUAL REPORT</h3>
+<p class="text-slate-400 text-xs font-bold tracking-widest uppercase">Fiscal Year 2024</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="h-4 bg-slate-100 w-3/4 rounded-full"></div>
+<div class="h-4 bg-slate-100 w-full rounded-full"></div>
+<div class="h-4 bg-slate-100 w-5/6 rounded-full"></div>
+<div class="h-4 bg-slate-100 w-full rounded-full"></div>
+<div class="h-4 bg-slate-100 w-2/3 rounded-full"></div>
+</div>
+<div class="mt-12 grid grid-cols-2 gap-8">
+<div class="space-y-3">
+<div class="h-32 bg-slate-50 rounded-lg border border-slate-100 flex flex-col justify-end p-4">
+<div class="flex items-end gap-1">
+<div class="w-full h-12 bg-primary/20 rounded-t-sm"></div>
+<div class="w-full h-20 bg-primary/40 rounded-t-sm"></div>
+<div class="w-full h-16 bg-primary/60 rounded-t-sm"></div>
+<div class="w-full h-24 bg-primary rounded-t-sm"></div>
+</div>
+</div>
+<div class="h-3 bg-slate-100 w-full rounded-full"></div>
+</div>
+<div class="space-y-3">
+<div class="h-32 bg-slate-50 rounded-lg border border-slate-100 flex items-center justify-center">
+<div class="w-20 h-20 rounded-full border-8 border-primary border-t-transparent animate-pulse opacity-50"></div>
+</div>
+<div class="h-3 bg-slate-100 w-full rounded-full"></div>
+</div>
+</div>
+<div class="mt-auto pt-12 text-center text-slate-300 text-[10px] font-medium tracking-widest uppercase">
+                            Digital Clutter AI - Secure Document Protocol
+                        </div>
+</div>
+<!-- Floating Overlay for interactivity sense -->
+<div class="absolute bottom-6 right-6 bg-white/80 backdrop-blur shadow-lg px-4 py-2 rounded-full border border-slate-200 text-xs font-semibold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+                        Document Scanned &amp; Verified
+                    </div>
+</div>
+</div>
+<!-- Right: Metadata & AI Insights Panel -->
+<aside class="w-full lg:w-96 flex flex-col gap-6">
+<!-- Metadata Card -->
+<section class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-slate-100">
+<h2 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">info</span>
+                        File Details
+                    </h2>
+<div class="space-y-4">
+<div class="flex flex-col gap-1">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">File Name</span>
+<span class="text-sm font-semibold text-slate-900 break-all">Q4_Financial_Report_Final_V2.pdf</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Size</span>
+<span class="text-sm font-semibold text-slate-900">4.2 MB</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Type</span>
+<span class="text-sm font-semibold text-slate-900">PDF Document</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Upload Date</span>
+<span class="text-sm font-semibold text-slate-900">October 24, 2024 • 2:14 PM</span>
+</div>
+</div>
+<div class="mt-8 flex flex-col gap-2">
+<button class="w-full bg-slate-100 hover:bg-slate-200 text-slate-900 py-3 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">download</span>
+                            Download
+                        </button>
+<div class="grid grid-cols-2 gap-2">
+<button class="bg-slate-50 hover:bg-slate-100 text-slate-600 py-3 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">share</span>
+                                Share
+                            </button>
+<button class="bg-error-container/20 hover:bg-error-container/40 text-error py-3 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">delete</span>
+                                Delete
+                            </button>
+</div>
+</div>
+</section>
+<!-- AI Insights Card -->
+<section class="bg-slate-900 text-white p-6 rounded-xl shadow-xl relative overflow-hidden group">
+<!-- Subtle AI Glow -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-blue-600/30 blur-[60px] rounded-full group-hover:bg-blue-600/50 transition-colors"></div>
+<div class="relative z-10">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-lg font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-400">auto_awesome</span>
+                                AI Insights
+                            </h2>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-black px-2 py-0.5 rounded-full uppercase tracking-tighter">Verified</span>
+</div>
+<div class="mb-6">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-2">Smart Tags</span>
+<div class="flex flex-wrap gap-2">
+<span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">Financial</span>
+<span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">Q4 2024</span>
+<span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">Revenue</span>
+<span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">Audit-Ready</span>
+</div>
+</div>
+<div class="space-y-2">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest block">Executive Summary</span>
+<p class="text-sm text-slate-300 leading-relaxed font-body italic">
+                                "This document contains a comprehensive quarterly analysis showing a <span class="text-blue-400 font-bold">12% growth</span> in net margins. Key risk identified: operational overhead in Eastern regions. Recommend filing under 'Strategic Assets'."
+                            </p>
+</div>
+<button class="mt-8 w-full bg-blue-600 hover:bg-blue-500 text-white py-3 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-blue-900/40">
+                            Ask AI about this file
+                        </button>
+</div>
+</section>
+<!-- History/Context -->
+<section class="flex-1 flex flex-col gap-3">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest ml-1">Recent Activity</span>
+<div class="space-y-4">
+<div class="flex gap-3 items-start">
+<div class="w-2 h-2 rounded-full bg-blue-500 mt-1.5 ring-4 ring-blue-100"></div>
+<div>
+<p class="text-xs font-bold text-slate-900">You uploaded this file</p>
+<p class="text-[10px] text-slate-500 font-medium">Oct 24 • 2:14 PM</p>
+</div>
+</div>
+<div class="flex gap-3 items-start opacity-60">
+<div class="w-2 h-2 rounded-full bg-slate-300 mt-1.5"></div>
+<div>
+<p class="text-xs font-bold text-slate-700">AI Classification complete</p>
+<p class="text-[10px] text-slate-500 font-medium">Oct 24 • 2:15 PM</p>
+</div>
+</div>
+</div>
+</section>
+</aside>
+</main>
+<!-- Footer Component -->
+<footer class="w-full py-12 bg-slate-100 mt-auto flex flex-col items-center justify-center gap-4 text-center">
+<div class="font-bold text-slate-900">Digital Clutter AI</div>
+<div class="font-manrope text-xs text-slate-500">© 2024 Digital Clutter AI. Editorial Intelligence.</div>
+<div class="flex gap-6">
+<a class="text-xs text-slate-500 hover:text-slate-900 underline transition-colors" href="#">Privacy Policy</a>
+<a class="text-xs text-slate-500 hover:text-slate-900 underline transition-colors" href="#">Terms of Service</a>
+<a class="text-xs text-slate-500 hover:text-slate-900 underline transition-colors" href="#">Cookie Policy</a>
+</div>
+</footer>
+</div>
+</body></html>

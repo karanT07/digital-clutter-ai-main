@@ -2,28 +2,45 @@ const express = require("express");
 const cors = require("cors");
 const morgan = require("morgan");
 
-const testRoutes = require("./routes/testRoutes");
+const routes = require("./routes");
+const { notFoundHandler, errorHandler } = require("./middleware/errorHandler");
 
 const app = express();
 
-// Allows our backend to accept requests from other origins like a frontend app
 app.use(cors());
-
-// Lets Express understand JSON data sent in request bodies
 app.use(express.json());
-
-// Logs request details in the terminal, which is very useful during development
+app.use(express.urlencoded({ extended: true }));
 app.use(morgan("dev"));
 
-// A small health-check style route for the root URL
 app.get("/", (req, res) => {
   res.json({
     success: true,
-    message: "Welcome to the Digital Clutter AI backend.",
+    message: "Digital Clutter AI backend is running.",
+    docs: "/api",
   });
 });
 
-// All test-related routes will start with /api/test
-app.use("/api/test", testRoutes);
+app.get("/api", (req, res) => {
+  res.json({
+    success: true,
+    message: "API index for Digital Clutter AI.",
+    modules: [
+      "auth",
+      "dashboard",
+      "files",
+      "search",
+      "notifications",
+      "analytics",
+      "profile",
+      "settings",
+      "support",
+      "public",
+    ],
+  });
+});
+
+app.use("/api", routes);
+app.use(notFoundHandler);
+app.use(errorHandler);
 
 module.exports = app;

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Upload - Digital Clutter AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "background": "#f7f9fb",
+              "outline": "#717786",
+              "on-secondary-fixed": "#111d26",
+              "on-secondary-fixed-variant": "#3d4853",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#eff1f3",
+              "on-primary-fixed": "#001a41",
+              "on-surface-variant": "#414755",
+              "on-background": "#191c1e",
+              "tertiary-fixed-dim": "#ffb595",
+              "surface": "#f7f9fb",
+              "inverse-primary": "#adc6ff",
+              "on-tertiary-fixed": "#351000",
+              "secondary-fixed-dim": "#bcc8d5",
+              "on-primary-fixed-variant": "#004493",
+              "on-error": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "secondary-container": "#d8e4f2",
+              "outline-variant": "#c1c6d7",
+              "primary-container": "#0070eb",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary": "#54606b",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-container": "#5a6671",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e6e8ea",
+              "inverse-surface": "#2d3133",
+              "tertiary-container": "#c64f00",
+              "primary-fixed-dim": "#adc6ff",
+              "surface-dim": "#d8dadc",
+              "secondary-fixed": "#d8e4f2",
+              "on-surface": "#191c1e",
+              "primary": "#0058bc",
+              "on-primary-container": "#fefcff",
+              "surface-bright": "#f7f9fb",
+              "on-secondary": "#ffffff",
+              "surface-container": "#eceef0",
+              "primary-fixed": "#d8e2ff",
+              "tertiary-fixed": "#ffdbcc",
+              "on-tertiary-container": "#fffbff",
+              "surface-tint": "#005bc1",
+              "tertiary": "#9e3d00",
+              "surface-variant": "#e0e3e5"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .bg-glass {
+        backdrop-filter: blur(20px);
+      }
+    </style>
+</head>
+<body class="bg-background font-body text-on-background">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl flex items-center justify-between px-6 py-3 w-full max-w-full shadow-sm">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold tracking-tighter text-slate-900 font-headline">Digital Clutter AI</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-manrope tracking-tight text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors" href="#">Features</a>
+<a class="font-manrope tracking-tight text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors" href="#">Pricing</a>
+<a class="font-manrope tracking-tight text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center bg-surface-container-low rounded-full px-4 py-1.5 gap-2">
+<span class="material-symbols-outlined text-outline text-sm">search</span>
+<input class="bg-transparent border-none text-sm focus:ring-0 w-48 font-body" placeholder="Search files..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-slate-500 p-2 hover:bg-slate-100/50 rounded-full transition-all">notifications</button>
+<button class="material-symbols-outlined text-slate-500 p-2 hover:bg-slate-100/50 rounded-full transition-all">settings</button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-5 py-2 rounded-full font-manrope text-sm font-medium shadow-md active:scale-95 transition-all">Get Started</button>
+</div>
+</nav>
+<div class="flex h-screen pt-16">
+<!-- SideNavBar (Shared Component) -->
+<aside class="h-screen w-64 bg-slate-50 flex flex-col p-4 gap-2 border-r-0">
+<div class="mb-8 px-4 flex flex-col">
+<span class="text-lg font-black text-slate-900 font-headline">Digital Clutter AI</span>
+<span class="text-xs text-slate-500 font-medium">Intelligent Surface</span>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-transform duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-manrope text-sm font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 bg-white text-blue-700 rounded-xl px-4 py-3 shadow-sm transition-transform duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="font-manrope text-sm font-semibold">Files</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-transform duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-manrope text-sm font-semibold">Search</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-transform duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="font-manrope text-sm font-semibold">Analytics</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:bg-slate-200/50 rounded-xl transition-transform duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-manrope text-sm font-semibold">Settings</span>
+</a>
+</nav>
+<div class="mt-4 px-2">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-white py-3 rounded-xl font-manrope text-sm font-bold shadow-sm active:scale-95 transition-all">Upload New File</button>
+</div>
+<div class="mt-auto flex flex-col gap-1 border-t border-slate-200/50 pt-4">
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:underline" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="font-manrope text-xs">Support</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 px-4 py-3 hover:underline" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-manrope text-xs">Sign Out</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-12 py-12 bg-surface">
+<header class="mb-12">
+<h1 class="font-headline text-4xl font-extrabold tracking-tight text-on-surface mb-2">Upload Files</h1>
+<p class="font-body text-lg text-on-surface-variant max-w-2xl leading-relaxed">Let AI organize your chaos. Drop your cluttered PDFs, images, and documents here for intelligent sorting.</p>
+</header>
+<!-- Upload Zone -->
+<section class="mb-16">
+<div class="relative group bg-surface-container-lowest border-2 border-dashed border-primary/30 rounded-xl p-20 flex flex-col items-center justify-center transition-all duration-300 hover:border-primary hover:bg-primary-fixed/20">
+<div class="w-24 h-24 bg-primary-fixed rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'FILL' 1;">cloud_upload</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-2">Drag and drop your digital clutter</h3>
+<p class="font-body text-on-surface-variant mb-8">Support for PDF, JPG, PNG, DOCX up to 50MB</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-xl font-manrope font-bold text-lg shadow-xl active:scale-95 transition-all hover:shadow-2xl">Select Files</button>
+</div>
+</section>
+<!-- Recent Uploads / Active Status -->
+<section class="max-w-5xl">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-2xl font-bold text-on-surface">Recent Activity</h2>
+<button class="text-primary font-manrope font-semibold text-sm hover:underline">View All History</button>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Active Upload 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex items-center gap-6 shadow-sm">
+<div class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container">description</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-2">
+<span class="font-manrope font-bold text-on-surface">Invoice_Archive_2023.pdf</span>
+<span class="font-body text-sm text-primary font-semibold">75% • 1.2s remaining</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-3/4 rounded-full"></div>
+</div>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-error transition-colors">cancel</button>
+</div>
+<!-- AI Insight Chip Sample -->
+<div class="bg-tertiary-fixed/40 p-4 rounded-full flex items-center gap-3 max-w-fit px-6 ml-12 -mt-2 z-10">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-on-tertiary-fixed-variant text-xs font-bold font-manrope">AI Insight: We detected 12 duplicate invoices in this file. Sorting now...</span>
+</div>
+<!-- Active Upload 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex items-center gap-6 shadow-sm mt-2">
+<div class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container">image</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-2">
+<span class="font-manrope font-bold text-on-surface">Project_Moodboard_HQ.jpg</span>
+<span class="font-body text-sm text-primary font-semibold">40% • 4.5s remaining</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-2/5 rounded-full"></div>
+</div>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-error transition-colors">cancel</button>
+</div>
+<!-- Completed Item -->
+<div class="bg-surface-container-low p-6 rounded-xl flex items-center gap-6 opacity-80">
+<div class="w-12 h-12 bg-outline-variant/20 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-outline">picture_as_pdf</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center">
+<span class="font-manrope font-bold text-on-surface">Tax_Documents_Verified.pdf</span>
+<div class="flex items-center gap-2 text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+<span class="font-body text-sm font-semibold">Organized by AI</span>
+</div>
+</div>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-on-surface transition-colors">more_vert</button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Footer (Shared Component) -->
+<footer class="bg-slate-100 py-12 flex flex-col items-center justify-center gap-4 text-center">
+<div class="flex items-center gap-2">
+<span class="font-bold text-slate-900 font-headline">Digital Clutter AI</span>
+<span class="text-slate-400 font-light">|</span>
+<span class="font-manrope text-xs text-slate-500">Editorial Intelligence.</span>
+</div>
+<div class="flex gap-8">
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Privacy Policy</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Terms of Service</a>
+<a class="font-manrope text-xs text-slate-500 hover:text-slate-900 underline" href="#">Cookie Policy</a>
+</div>
+<p class="font-manrope text-[10px] text-slate-400 mt-2">© 2024 Digital Clutter AI. All rights reserved.</p>
+</footer>
+</body></html>
